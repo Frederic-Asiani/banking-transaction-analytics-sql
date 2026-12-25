@@ -4,7 +4,7 @@
 
 **Comment repérer les mouvements inhabituels et évaluer la qualité des flux sans conclure automatiquement à une fraude ?**
 
-[Portfolio Studio 2027](https://frederic-asiani.github.io/index.html) · [Laboratoire SQL interactif](https://frederic-asiani.github.io/projets/01-surveillance-transactions/) · [Code SQL](analyses.sql) · [Résultats](resultats_valides.json)
+[Portfolio Studio 2027](https://frederic-asiani.github.io/index.html) · [Laboratoire SQL interactif](https://frederic-asiani.github.io/projets/01-surveillance-transactions/) · [Code SQL](analyses.sql) · [Résultats](resultats_valides.json) · [Profil GitHub](https://github.com/Frederic-Asiani) · [Travaux sélectionnés](https://frederic-asiani.github.io/index.html#selection)
 
 > Étude de démonstration : toutes les données et tous les résultats ci-dessous sont synthétiques, sans affiliation à une institution réelle.
 
