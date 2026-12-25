@@ -75,3 +75,9 @@ Ou ouvrir `banque_demo.sqlite` dans DB Browser for SQLite, DBeaver ou Python sql
 
 ---
 **Freddy Asiani** · Finance & politiques publiques · [LinkedIn](https://www.linkedin.com/in/freddy-asiani/) · [Portfolio](https://frederic-asiani.github.io/index.html)
+
+## Contrôle qualité & périmètre / Quality review
+
+Les règles horaires sont des intervalles calendaires fixes ; le comparateur d'anomalie est rétrospectif (pas une alerte temps réel). Le contrôle a relevé des ouvertures antérieures aux dates d’entrée des clients.
+
+[Contrôles réalisés, limites et améliorations](https://frederic-asiani.github.io/projets/01-surveillance-transactions/#qualite).
